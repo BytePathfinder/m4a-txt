@@ -1,0 +1,10 @@
+pydub>=0.25.1
+SpeechRecognition>=3.10.0
+tqdm>=4.65.0
+baidu-aip>=4.16.0
+google-cloud-speech>=2.21.0
+PyYAML>=6.0
+psutil>=5.9.0
+openai-whisper>=20231117
+torch>=2.0.0
+numpy>=1.21.0

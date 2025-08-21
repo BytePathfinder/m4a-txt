@@ -1,0 +1,31 @@
+# M4A转文本工具配置文件示例
+
+# 语音识别配置
+recognition:
+  language: "zh-CN" # 识别语言 (zh-CN, en-US, ja-JP 等)
+  service: "whisper" # 识别服务 (whisper, google, baidu, azure)
+
+  # 百度语音识别配置 (如果使用baidu服务)
+  # api_key: "your_baidu_api_key"
+  # secret_key: "your_baidu_secret_key"
+
+  # Azure语音识别配置 (如果使用azure服务)
+  # api_key: "your_azure_key"
+  # region: "your_azure_region"
+
+# Whisper离线识别配置 (推荐使用，保护隐私)
+whisper:
+  model: "large" # 模型大小 (tiny, base, small, medium, large)
+  device: "auto" # 运行设备 (auto, cpu, cuda)
+  temperature: 0.0 # 温度参数 (0.0-1.0, 0.0为确定性输出)
+  beam_size: 5 # 束搜索大小 (提高准确率)
+  best_of: 5 # 采样次数 (提高准确率)
+
+# 输出配置
+output:
+  directory: "./output" # 输出目录
+  overwrite_existing: false # 是否覆盖已存在的文件
+
+# 日志配置
+logging:
+  level: "INFO" # 日志级别 (DEBUG, INFO, WARNING, ERROR, CRITICAL)
